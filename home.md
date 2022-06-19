@@ -7,8 +7,8 @@
 ```diff
 - test
 + sol
+! orange
+# gray
 ```
-
-<span style="color:blue;">A Blue Heading</span>
 
 $`\textcolor{red}{\text{your text}}`$ 
