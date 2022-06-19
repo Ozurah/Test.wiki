@@ -8,3 +8,7 @@
 - test
 + sol
 ```
+
+<span style="color:blue;">A Blue Heading</span>
+
+$`\textcolor{red}{\text{your text}}`$ 
